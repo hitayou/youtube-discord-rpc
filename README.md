@@ -33,10 +33,16 @@ pyinstaller --noconsole --onefile --icon="icon.ico" --add-data "icon.ico;." main
 
 ## Установка расширения для браузера
 
-**Chrome / Edge / Brave / Vivaldi:**
-1. Открой `chrome://extensions/` (или `edge://extensions/`)
-2. Установи последнюю версию расширения
-4. Готово! Расширение появится в списке
+Установка:
+Скачать extension.zip.
+Распаковать extension.zip в любую удобную вам папку.
+Включить режим разработчика: Управление расширениями - Режим разработчика.
+Пример: Microsoft Edge
+<img width="334" height="1048" alt="Снимок экрана 2026-12-04 014938" src="https://github.com/user-attachments/assets/14d52938-0f2a-4106-9115-64b3c9bf7f99" />
+Нажать на "Загрузить распакованное"
+<img width="865" height="116" alt="Снимок экрана 2026-12-04 015056" src="https://github.com/user-attachments/assets/4a59f1e6-c0b4-452b-bc60-243ae2ffb565" />
+И выбрать папку куда распаковали extension.zip.
+Все! Запускаем YouTube-Discord-RPC.exe, заходим на любое видео на YouTube.com и теперь у вас в активностях показывается видео которое смотрите в реальном времени.
 
 ## Как это работает
 
