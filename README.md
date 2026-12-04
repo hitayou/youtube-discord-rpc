@@ -27,7 +27,7 @@ python main.py
 ```bash
 cd app
 pip install -r requirements.txt pyinstaller
-pyinstaller --onefile --windowed --name "YouTube-Discord-RPC" main.py
+pyinstaller --noconsole --onefile --icon="icon.ico" --add-data "icon.ico;." main.py
 ```
 Готовый `.exe` будет в `dist/`.
 
